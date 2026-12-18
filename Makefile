@@ -46,6 +46,7 @@ clean:  ## Clean the project
 # Maintainer-only commands
 upload_pypi:  ## Maintainer only - Upload latest version to PyPi
 	@echo Uploading to PyPi...
+	rm -rf dist
 	uv build
-	uvx uv-publish
+	uv publish
 	@echo Done!
